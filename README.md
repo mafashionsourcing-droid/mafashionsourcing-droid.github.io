@@ -1,2 +1,2 @@
-# mafashionsourcing-droid.github.io
+# mafashionsourcing
 M &amp; A Fashion Sourcing – Bangladesh
